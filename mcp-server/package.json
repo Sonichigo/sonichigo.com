@@ -1,0 +1,14 @@
+{
+  "name": "sonichigo-blog-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "MCP server exposing read/write access to blog posts in data/posts only",
+  "main": "index.mjs",
+  "scripts": { "start": "node index.mjs", "start:stdio": "node index.mjs --stdio", "inspect": "npx @modelcontextprotocol/inspector node index.mjs" },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "gray-matter": "^4.0.3",
+    "zod": "^3.25.0"
+  }
+}
